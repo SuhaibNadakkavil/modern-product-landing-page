@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta Tags -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>SONIQ – Premium Wireless Headphones | Product Landing Page</title>
+  <meta name="description" content="Experience immersive audio with SONIQ wireless headphones. Modern product landing page built with Tailwind CSS." />
+
+  <!-- Open Graph (Social Media Preview) -->
+  <meta property="og:title" content="SONIQ – Premium Wireless Headphones" />
+  <meta property="og:description" content="Modern product landing page showcasing SONIQ Wireless Headphones." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@300;400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bone: "#FAFAF8",
+            charcoal: "#333333",
+            graytext: "#555555",
+            bordergray: "#E5E7EB",
+            accent: "#1E40AF",
+          },
+          fontFamily: {
+            inter: ["Inter", "sans-serif"],
+            merriweather: ["Merriweather", "serif"],
+            playfair: ["Playfair Display", "serif"],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS Scroll Animations (Optional but Recommended) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== Header / Navbar ===== -->
+<header class="sticky top-0 bg-white border-b border-bordergray z-50">
+  <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+
+    <!-- Logo -->
+    <a href="#" class="font-playfair text-2xl text-charcoal font-semibold">
+      SONIQ
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center gap-8 text-charcoal font-inter">
+      <li><a href="#features" class="hover:text-accent transition">Features</a></li>
+      <li><a href="#gallery" class="hover:text-accent transition">Gallery</a></li>
+      <li><a href="#pricing" class="hover:text-accent transition">Pricing</a></li>
+      <li><a href="#contact" class="hover:text-accent transition">Contact</a></li>
+    </ul>
+
+    <!-- Desktop CTA -->
+    <div class="hidden md:block">
+      <a href="#pricing"
+        class="bg-accent text-white px-5 py-2 rounded-lg font-inter font-medium hover:opacity-90 transition">
+        Buy Now
+      </a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="mobile-btn"
+      class="md:hidden text-charcoal focus:outline-none">
+      <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none"
+        viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+
+      <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 hidden" fill="none"
+        viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-bordergray">
+    <ul class="flex flex-col px-6 py-4 text-charcoal font-inter space-y-4">
+      <li><a href="#features" class="block hover:text-accent transition">Features</a></li>
+      <li><a href="#gallery" class="block hover:text-accent transition">Gallery</a></li>
+      <li><a href="#pricing" class="block hover:text-accent transition">Pricing</a></li>
+      <li><a href="#contact" class="block hover:text-accent transition">Contact</a></li>
+
+      <!-- Mobile CTA -->
+      <a href="#pricing"
+        class="mt-4 bg-accent text-white px-5 py-3 rounded-lg font-medium text-center hover:opacity-90 transition">
+        Buy Now
+      </a>
+    </ul>
+  </div>
+</header>
+<!-- ===== Hero Section ===== -->
+<section id="home" class="bg-bone">
+  <div class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- Left Content -->
+    <div data-aos="fade-up" data-aos-duration="800">
+      <h1 class="text-4xl md:text-5xl font-inter font-bold text-charcoal leading-tight mb-6">
+        Hear Every Detail. <br /> Feel Every Beat.
+      </h1>
+
+      <p class="text-graytext font-merriweather text-lg leading-relaxed mb-8 max-w-md">
+        Experience studio-quality audio designed for everyday life. SONIQ headphones combine premium engineering with comfort-focused design.
+      </p>
+
+      <!-- Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="#pricing"
+          class="bg-accent text-white px-7 py-3 rounded-lg font-inter font-medium text-center hover:opacity-90 transition">
+          Buy Now
+        </a>
+
+        <a href="#features"
+          class="border border-charcoal text-charcoal px-7 py-3 rounded-lg font-inter font-medium text-center hover:bg-charcoal hover:text-white transition">
+          Explore Features
+        </a>
+      </div>
+    </div>
+
+    <!-- Right Hero Image -->
+    <div class="flex justify-center" data-aos="fade-left" data-aos-duration="900">
+      <img src="./assets/headphone-main.png"
+        alt="SONIQ Headphones"
+        class="w-[85%] md:w-full drop-shadow-xl rounded-xl select-none" />
+    </div>
+
+  </div>
+</section>
+<!-- ===== Highlights Section ===== -->
+<section id="highlights" class="bg-bone py-20">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-14" data-aos="fade-up" data-aos-duration="800">
+      <h2 class="text-3xl md:text-4xl font-inter font-bold text-charcoal mb-4">
+        Why Choose SONIQ
+      </h2>
+      <p class="text-graytext font-merriweather max-w-2xl mx-auto">
+        Engineered for clarity, comfort, and immersive sound—perfect for music, work, and travel.
+      </p>
+    </div>
+
+    <!-- 3 Highlight Cards -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-white border border-bordergray rounded-xl p-8 shadow-sm hover:shadow-md transition"
+           data-aos="fade-up" data-aos-delay="0">
+        <div class="mb-5">
+          <img src="./assets/icon-sound.png" class="h-12 w-12" alt="Premium Sound">
+        </div>
+        <h3 class="font-inter text-xl font-semibold text-charcoal mb-3">
+          Premium Sound Engineering
+        </h3>
+        <p class="text-graytext font-merriweather leading-relaxed">
+          Balanced frequency response delivering rich bass and crystal-clear highs.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white border border-bordergray rounded-xl p-8 shadow-sm hover:shadow-md transition"
+           data-aos="fade-up" data-aos-delay="100">
+        <div class="mb-5">
+          <img src="./assets/icon-noise.png" class="h-12 w-12" alt="Noise Cancellation">
+        </div>
+        <h3 class="font-inter text-xl font-semibold text-charcoal mb-3">
+          Smart Noise Cancellation
+        </h3>
+        <p class="text-graytext font-merriweather leading-relaxed">
+          Hybrid ANC technology that reduces ambient noise in any environment.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white border border-bordergray rounded-xl p-8 shadow-sm hover:shadow-md transition"
+           data-aos="fade-up" data-aos-delay="200">
+        <div class="mb-5">
+          <img src="./assets/icon-battery.png" class="h-12 w-12" alt="Battery Life">
+        </div>
+        <h3 class="font-inter text-xl font-semibold text-charcoal mb-3">
+          40-Hour Battery Life
+        </h3>
+        <p class="text-graytext font-merriweather leading-relaxed">
+          All-day power with fast USB-C charging and improved efficiency.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ===== Detailed Features Section ===== -->
+<section id="features" class="bg-bone py-24">
+  <div class="max-w-6xl mx-auto px-6 space-y-32">
+
+    <!-- Feature 1 -->
+    <div class="grid md:grid-cols-2 gap-12 items-center"
+         data-aos="fade-up" data-aos-duration="800">
+      
+      <!-- Image -->
+      <div class="flex justify-center">
+        <img src="./assets/feature-audio.png"
+             alt="Immersive Audio"
+             class="rounded-xl drop-shadow-xl w-full md:w-[90%]" />
+      </div>
+
+      <!-- Text -->
+      <div>
+        <h3 class="text-3xl font-inter font-bold text-charcoal mb-4">
+          Immersive Audio Tuning
+        </h3>
+        <p class="text-graytext font-merriweather leading-relaxed mb-6">
+          Experience precise sound engineered with balanced drivers that deliver
+          rich bass, detailed mids, and crystal-clear highs—perfect for music, gaming,
+          and work calls.
+        </p>
+        <ul class="list-disc ml-5 text-graytext font-merriweather space-y-2">
+          <li>50mm precision drivers</li>
+          <li>Studio-grade frequency tuning</li>
+          <li>Low-distortion high-volume mode</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Feature 2 -->
+    <div class="grid md:grid-cols-2 gap-12 items-center md:flex-row-reverse"
+         data-aos="fade-up" data-aos-duration="900">
+
+      <!-- Image -->
+      <div class="flex justify-center">
+        <img src="./assets/feature-anc.png"
+             alt="Noise Cancellation"
+             class="rounded-xl drop-shadow-xl w-full md:w-[90%]" />
+      </div>
+
+      <!-- Text -->
+      <div>
+        <h3 class="text-3xl font-inter font-bold text-charcoal mb-4">
+          Smart Noise Cancellation
+        </h3>
+        <p class="text-graytext font-merriweather leading-relaxed mb-6">
+          Hybrid Active Noise Cancellation blocks unwanted external sounds so
+          you can stay focused anywhere—offices, cafés, flights, or outdoors.
+        </p>
+        <ul class="list-disc ml-5 text-graytext font-merriweather space-y-2">
+          <li>Hybrid ANC with dual microphones</li>
+          <li>Ambient mode for outside awareness</li>
+          <li>Up to -30dB noise reduction</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Feature 3 -->
+    <div class="grid md:grid-cols-2 gap-12 items-center"
+         data-aos="fade-up" data-aos-duration="900">
+
+      <!-- Image -->
+      <div class="flex justify-center">
+        <img src="./assets/feature-comfort.png"
+             alt="Comfort Design"
+             class="rounded-xl drop-shadow-xl w-full md:w-[90%]" />
+      </div>
+
+      <!-- Text -->
+      <div>
+        <h3 class="text-3xl font-inter font-bold text-charcoal mb-4">
+          Feather-Light Comfort
+        </h3>
+        <p class="text-graytext font-merriweather leading-relaxed mb-6">
+          Designed for long listening sessions with ultra-soft ear cushions,
+          adjustable headband pressure, and breathable padding.
+        </p>
+        <ul class="list-disc ml-5 text-graytext font-merriweather space-y-2">
+          <li>Ergonomic pressure-balanced design</li>
+          <li>Breathable memory foam cushions</li>
+          <li>Lightweight frame for all-day comfort</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Feature 4 -->
+    <div class="grid md:grid-cols-2 gap-12 items-center md:flex-row-reverse"
+         data-aos="fade-up" data-aos-duration="1000">
+
+      <!-- Image -->
+      <div class="flex justify-center">
+        <img src="./assets/feature-battery.png"
+             alt="Battery & Connectivity"
+             class="rounded-xl drop-shadow-xl w-full md:w-[90%]" />
+      </div>
+
+      <!-- Text -->
+      <div>
+        <h3 class="text-3xl font-inter font-bold text-charcoal mb-4">
+          Fast Charging & Smart Connectivity
+        </h3>
+        <p class="text-graytext font-merriweather leading-relaxed mb-6">
+          SONIQ uses the latest Bluetooth 5.3 technology for seamless wireless
+          performance and ultra-fast USB-C charging.
+        </p>
+        <ul class="list-disc ml-5 text-graytext font-merriweather space-y-2">
+          <li>Bluetooth 5.3 low-latency</li>
+          <li>Dual-device pairing</li>
+          <li>10-minute quick charge = 6 hours playback</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- ===== Gallery Section ===== -->
+<section id="gallery" class="bg-bone py-24">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-14" data-aos="fade-up">
+      <h2 class="text-3xl md:text-4xl font-inter font-bold text-charcoal mb-4">
+        Product Gallery
+      </h2>
+      <p class="text-graytext font-merriweather max-w-2xl mx-auto">
+        Explore SONIQ from every angle. Premium materials, modern design, and immersive audio engineering.
+      </p>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <!-- Image 1 -->
+      <div data-aos="zoom-in" data-aos-delay="0">
+        <img src="./assets/gallery-1.png"
+             class="rounded-xl shadow-lg hover:scale-[1.03] transition"
+             alt="Headphone Image 1">
+      </div>
+
+      <!-- Image 2 -->
+      <div data-aos="zoom-in" data-aos-delay="100">
+        <img src="./assets/gallery-2.png"
+             class="rounded-xl shadow-lg hover:scale-[1.03] transition"
+             alt="Headphone Image 2">
+      </div>
+
+      <!-- Image 3 -->
+      <div data-aos="zoom-in" data-aos-delay="200">
+        <img src="./assets/gallery-3.png"
+             class="rounded-xl shadow-lg hover:scale-[1.03] transition"
+             alt="Headphone Image 3">
+      </div>
+
+      <!-- Image 4 -->
+      <div data-aos="zoom-in" data-aos-delay="300">
+        <img src="./assets/gallery-4.png"
+             class="rounded-xl shadow-lg hover:scale-[1.03] transition"
+             alt="Headphone Image 4">
+      </div>
+
+      <!-- Image 5 -->
+      <div data-aos="zoom-in" data-aos-delay="400">
+        <img src="./assets/gallery-5.png"
+             class="rounded-xl shadow-lg hover:scale-[1.03] transition"
+             alt="Headphone Image 5">
+      </div>
+
+      <!-- Image 6 -->
+      <div data-aos="zoom-in" data-aos-delay="500">
+        <img src="./assets/gallery-6.png"
+             class="rounded-xl shadow-lg hover:scale-[1.03] transition"
+             alt="Headphone Image 6">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- ===== Pricing Section ===== -->
+<section id="pricing" class="bg-white py-24 border-t border-bordergray">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+
+    <!-- Heading -->
+    <div class="mb-12" data-aos="fade-up">
+      <h2 class="text-3xl md:text-4xl font-inter font-bold text-charcoal mb-4">
+        Simple, Transparent Pricing
+      </h2>
+      <p class="text-graytext font-merriweather">
+        Get premium sound without the premium price tag.
+      </p>
+    </div>
+
+    <!-- Pricing Card -->
+    <div class="bg-bone border border-bordergray rounded-2xl shadow-sm p-10 max-w-lg mx-auto"
+         data-aos="zoom-in" data-aos-duration="900">
+
+      <h3 class="text-2xl font-inter font-semibold text-charcoal mb-4">
+        SONIQ Wireless Headphones
+      </h3>
+
+      <p class="text-5xl font-inter font-bold text-charcoal mb-4">
+        ₹4,999
+      </p>
+
+      <p class="text-graytext font-merriweather mb-8">
+        40-hour battery • Noise cancellation • Fast charging • Premium build
+      </p>
+
+      <a href="#"
+         class="bg-accent text-white px-8 py-4 rounded-xl font-inter font-medium hover:opacity-90 transition inline-block">
+        Buy Now
+      </a>
+
+      <p class="text-graytext font-merriweather mt-6 text-sm">
+        30-day return policy • Free shipping across India
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- ===== Footer Section ===== -->
+<footer class="bg-charcoal text-white py-16">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+
+    <!-- Brand -->
+    <div data-aos="fade-up">
+      <h3 class="font-playfair text-3xl font-semibold mb-4">SONIQ</h3>
+      <p class="text-gray-300 font-merriweather leading-relaxed">
+        Premium wireless headphones crafted for immersive sound and all-day comfort.
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div data-aos="fade-up" data-aos-delay="100">
+      <h4 class="font-inter text-lg font-semibold mb-4">Quick Links</h4>
+      <ul class="space-y-3 text-gray-300">
+        <li><a href="#features" class="hover:text-white transition">Features</a></li>
+        <li><a href="#gallery" class="hover:text-white transition">Gallery</a></li>
+        <li><a href="#pricing" class="hover:text-white transition">Pricing</a></li>
+        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div data-aos="fade-up" data-aos-delay="200" id="contact">
+      <h4 class="font-inter text-lg font-semibold mb-4">Contact</h4>
+      <ul class="text-gray-300 space-y-3 font-merriweather">
+        <li>Email: support@soniqbrand.com</li>
+        <li>Phone: +91 98765 43210</li>
+        <li>Location: Bangalore, India</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="mt-12 text-center text-gray-400 text-sm font-merriweather">
+    © 2025 SONIQ. All rights reserved.
+  </div>
+</footer>
+<!-- AOS Animations -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+<!-- Mobile Menu Toggle -->
+<script>
+  const mobileBtn = document.getElementById("mobile-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const menuIcon = document.getElementById("menu-icon");
+  const closeIcon = document.getElementById("close-icon");
+
+  mobileBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+    menuIcon.classList.toggle("hidden");
+    closeIcon.classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>
