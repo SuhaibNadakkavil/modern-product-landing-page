@@ -1,4 +1,7 @@
 **📄 SONIQ – Premium Wireless Headphones Landing Page**
+
+<img width="1885" height="868" alt="image" src="https://github.com/user-attachments/assets/52ec0363-324a-440f-a972-16edcec00020" />
+
 A modern, minimal, and fully responsive product landing page designed for the SONIQ Wireless Headphones brand.
 Built with HTML5, Tailwind CSS, and smooth AOS scroll animations, this project demonstrates clean UI, strong product branding, and professional e-commerce presentation.
 
@@ -92,27 +95,6 @@ Tailwind CSS
 AOS.js (scroll animations)
 JavaScript (mobile nav toggle)
 Google Fonts
-
-**📂 Project Structure**
-modern-product-landing-page/
-│
-├── index.html
-├── /assets
-   ├── headphone-main.png
-   ├── feature-audio.png
-   ├── feature-anc.png
-   ├── feature-comfort.png
-   ├── feature-battery.png
-   ├── gallery-1.png
-   ├── gallery-2.png
-   ├── gallery-3.png
-   ├── gallery-4.png
-   ├── gallery-5.png
-   ├── gallery-6.png
-   ├── icon-sound.png
-   ├── icon-noise.png
-   └── icon-battery.png
-
 
 **📱 Responsive Design**
 _This landing page is optimized for:_
